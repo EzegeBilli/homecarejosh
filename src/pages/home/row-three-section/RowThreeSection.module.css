@@ -1,0 +1,34 @@
+.section_container {
+  padding: 4rem 0;
+}
+
+
+
+
+.img_container {
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 2rem;
+  padding-left: 30.3rem;
+  padding-right: 30.3rem;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 1024px) {
+  .img_container {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .img_container {
+    grid-template-columns: 1fr; 
+  }
+
+}
+
+.img_container img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
